@@ -1,0 +1,7 @@
+{
+  "name": "AWN Gestão Estratégica - Hub de Inteligência",
+  "description": "Uma plataforma moderna de gestão estratégica para pequenos negócios, com assistente de IA para suporte e análise de dados administrativos.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
